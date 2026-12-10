@@ -80,6 +80,12 @@ pub struct Executor {
     state: Arc<ExecutorState>,
 }
 
+impl Default for Executor {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl Executor {
     pub fn new() -> Self {
         Executor {
