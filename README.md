@@ -59,7 +59,6 @@ cargo run
 [1006.020ms][ThreadId(1)][run] задача #0 завершена, pending = 0
 [1006.030ms][ThreadId(1)][run] pending == 0 - notify_all()
 [1006.044ms][ThreadId(1)][run] pending == 0, выхожу
-Последний аккорд
 [1006.062ms][ThreadId(1)][main] Дело сделано - расходимся!!!
 ```
 
